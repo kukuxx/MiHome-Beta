@@ -3,13 +3,10 @@
 11.10.3335 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3335.html
 11.10.3335 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3335.html
 11.10.200.3361 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3361.html
-11.10.200.3361 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3361.html
-11.10.100.3141 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3141.html
 11.10.100.3141 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3141.html
 11.10 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3141.html
 11.9.201.3116 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3116.html
 11.9.201.3116 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3116.html
-11.9.200.2970 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2970.html
 11.9.200.2970 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2970.html
 11.9.100.2779 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2779.html
 11.9.100.2779 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2779.html
@@ -159,6 +156,8 @@
 8.10.200.3368 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3368.html
 8.10.200.3368 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3368.html
 8.10.199.3644 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3644.html
+8.10.199.3644 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3644.html
+8.10.199.3464 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3464.html
 8.10.199.3464 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3464.html
 8.10.199.3463 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3463.html
 8.10.199.3463 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3463.html
@@ -168,11 +167,9 @@
 8.9.201.3390 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3390.html
 8.9.201 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3390.html
 8.9.200.3201 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3201.html
-8.9.200.3201 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3201.html
 8.9.100.3053.3053 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3053.html
 8.9.100.3053.3053 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3053.html
 8.9 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3053.html
-8.8.199.2960 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2960.html
 8.8.199.2960 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2960.html
 8.8.199.2809 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2809.html
 8.8.199.2809 https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2809.html
