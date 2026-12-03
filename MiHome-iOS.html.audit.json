@@ -2,658 +2,6 @@
   "schema": 7,
   "rows": [
     {
-      "build": 2738,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2738.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2739,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2739.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2740,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2740.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2741,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2741.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2742,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2742.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2743,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2743.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2744,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2744.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2745,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2745.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2746,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2746.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2747,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2747.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2748,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2748.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2749,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2749.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2750,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2750.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2751,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2751.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2752,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2752.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2753,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2753.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2754,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2754.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2755,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2755.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2756,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2756.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2757,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2757.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2758,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2758.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2759,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2759.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2760,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2760.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2761,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2761.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2762,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2762.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2763,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2763.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2764,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2764.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2765,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2765.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2766,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2766.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2767,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2767.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2768,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2768.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2769,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2769.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2770,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2770.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2771,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2771.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2772,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2772.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2773,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2773.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2774,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2774.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2775,
-      "attempts": [
-        "retryable",
-        "ok"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2775.html",
-      "status": "ok",
-      "http_status": 206,
-      "candidates": [
-        {
-          "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build2775.plist",
-          "status": "ok",
-          "http_status": 200,
-          "version": "8.8.199.2775",
-          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build2775.ipa"
-        }
-      ],
-      "version": "8.8.199.2775",
-      "parsed_results": [
-        {
-          "build": 2775,
-          "version": "8.8.199.2775",
-          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build2775.ipa",
-          "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2775.html",
-          "plist": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build2775.plist"
-        }
-      ]
-    },
-    {
-      "build": 2776,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2776.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2777,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2777.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2778,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2778.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2779,
-      "attempts": [
-        "retryable",
-        "ok"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2779.html",
-      "status": "ok",
-      "http_status": 206,
-      "candidates": [
-        {
-          "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-xcode26-db-build2779.plist",
-          "status": "ok",
-          "http_status": 200,
-          "version": "11.9.100.2779",
-          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-xcode26-db-build2779.ipa"
-        }
-      ],
-      "version": "11.9.100.2779",
-      "parsed_results": [
-        {
-          "build": 2779,
-          "version": "11.9.100.2779",
-          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-xcode26-db-build2779.ipa",
-          "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2779.html",
-          "plist": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-xcode26-db-build2779.plist"
-        }
-      ]
-    },
-    {
-      "build": 2780,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2780.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2781,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2781.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2782,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2782.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2783,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2783.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2784,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2784.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2785,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2785.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2786,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2786.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2787,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2787.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2788,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2788.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2789,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2789.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2790,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2790.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2791,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2791.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2792,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2792.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
-      "build": 2793,
-      "attempts": [
-        "retryable",
-        "http_error"
-      ],
-      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2793.html",
-      "status": "http_error",
-      "http_status": 403,
-      "candidates": []
-    },
-    {
       "build": 2794,
       "attempts": [
         "retryable",
@@ -844,7 +192,7 @@
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2809.html",
       "status": "ok",
-      "http_status": 200,
+      "http_status": 206,
       "candidates": [
         {
           "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build2809.plist",
@@ -1484,6 +832,7 @@
     {
       "build": 2866,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2866.html",
@@ -1494,6 +843,7 @@
     {
       "build": 2867,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2867.html",
@@ -1504,6 +854,7 @@
     {
       "build": 2868,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2868.html",
@@ -1514,6 +865,7 @@
     {
       "build": 2869,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2869.html",
@@ -1524,6 +876,7 @@
     {
       "build": 2870,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2870.html",
@@ -1534,6 +887,7 @@
     {
       "build": 2871,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2871.html",
@@ -1544,6 +898,7 @@
     {
       "build": 2872,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2872.html",
@@ -1554,6 +909,7 @@
     {
       "build": 2873,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2873.html",
@@ -1564,6 +920,7 @@
     {
       "build": 2874,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2874.html",
@@ -1574,6 +931,7 @@
     {
       "build": 2875,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2875.html",
@@ -1584,6 +942,7 @@
     {
       "build": 2876,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2876.html",
@@ -1594,6 +953,7 @@
     {
       "build": 2877,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2877.html",
@@ -1604,6 +964,7 @@
     {
       "build": 2878,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2878.html",
@@ -1614,6 +975,7 @@
     {
       "build": 2879,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2879.html",
@@ -1624,6 +986,7 @@
     {
       "build": 2880,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2880.html",
@@ -1700,6 +1063,7 @@
     {
       "build": 2887,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2887.html",
@@ -1721,6 +1085,7 @@
     {
       "build": 2889,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2889.html",
@@ -1731,6 +1096,7 @@
     {
       "build": 2890,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2890.html",
@@ -1741,6 +1107,7 @@
     {
       "build": 2891,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2891.html",
@@ -1773,6 +1140,7 @@
     {
       "build": 2894,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2894.html",
@@ -1816,6 +1184,7 @@
     {
       "build": 2898,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2898.html",
@@ -1826,6 +1195,7 @@
     {
       "build": 2899,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2899.html",
@@ -1836,6 +1206,7 @@
     {
       "build": 2900,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2900.html",
@@ -1846,6 +1217,7 @@
     {
       "build": 2901,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2901.html",
@@ -1856,6 +1228,7 @@
     {
       "build": 2902,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2902.html",
@@ -1866,6 +1239,7 @@
     {
       "build": 2903,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2903.html",
@@ -1876,6 +1250,7 @@
     {
       "build": 2904,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2904.html",
@@ -1886,6 +1261,7 @@
     {
       "build": 2905,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2905.html",
@@ -1896,6 +1272,7 @@
     {
       "build": 2906,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2906.html",
@@ -1906,6 +1283,7 @@
     {
       "build": 2907,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2907.html",
@@ -1916,6 +1294,7 @@
     {
       "build": 2908,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2908.html",
@@ -1926,6 +1305,7 @@
     {
       "build": 2909,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2909.html",
@@ -1936,6 +1316,7 @@
     {
       "build": 2910,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2910.html",
@@ -1946,6 +1327,7 @@
     {
       "build": 2911,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2911.html",
@@ -1956,6 +1338,7 @@
     {
       "build": 2912,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2912.html",
@@ -1966,6 +1349,7 @@
     {
       "build": 2913,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2913.html",
@@ -1976,6 +1360,7 @@
     {
       "build": 2914,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2914.html",
@@ -1986,6 +1371,7 @@
     {
       "build": 2915,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2915.html",
@@ -1996,6 +1382,7 @@
     {
       "build": 2916,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2916.html",
@@ -2006,6 +1393,7 @@
     {
       "build": 2917,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2917.html",
@@ -2016,6 +1404,7 @@
     {
       "build": 2918,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2918.html",
@@ -2026,6 +1415,7 @@
     {
       "build": 2919,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2919.html",
@@ -2036,6 +1426,7 @@
     {
       "build": 2920,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2920.html",
@@ -2046,6 +1437,7 @@
     {
       "build": 2921,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2921.html",
@@ -2186,6 +1578,7 @@
     {
       "build": 2935,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2935.html",
@@ -2196,6 +1589,7 @@
     {
       "build": 2936,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2936.html",
@@ -2206,6 +1600,7 @@
     {
       "build": 2937,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2937.html",
@@ -2216,6 +1611,7 @@
     {
       "build": 2938,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2938.html",
@@ -2226,6 +1622,7 @@
     {
       "build": 2939,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2939.html",
@@ -2246,6 +1643,7 @@
     {
       "build": 2941,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2941.html",
@@ -2256,6 +1654,7 @@
     {
       "build": 2942,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2942.html",
@@ -2266,6 +1665,7 @@
     {
       "build": 2943,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2943.html",
@@ -2276,6 +1676,7 @@
     {
       "build": 2944,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2944.html",
@@ -2286,6 +1687,7 @@
     {
       "build": 2945,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2945.html",
@@ -2306,6 +1708,7 @@
     {
       "build": 2947,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2947.html",
@@ -2316,6 +1719,7 @@
     {
       "build": 2948,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2948.html",
@@ -2326,6 +1730,7 @@
     {
       "build": 2949,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2949.html",
@@ -2336,6 +1741,7 @@
     {
       "build": 2950,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2950.html",
@@ -2346,6 +1752,7 @@
     {
       "build": 2951,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2951.html",
@@ -2356,6 +1763,7 @@
     {
       "build": 2952,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2952.html",
@@ -2366,6 +1774,7 @@
     {
       "build": 2953,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2953.html",
@@ -2558,7 +1967,7 @@
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome2970.html",
       "status": "ok",
-      "http_status": 200,
+      "http_status": 206,
       "candidates": [
         {
           "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-xcode26-db-build2970.plist",
@@ -3520,7 +2929,6 @@
     {
       "build": 3063,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3063.html",
@@ -3541,6 +2949,7 @@
     {
       "build": 3065,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3065.html",
@@ -4937,28 +4346,16 @@
     {
       "build": 3201,
       "attempts": [
-        "ok"
+        "parse_failed"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3201.html",
-      "status": "ok",
+      "status": "parse_failed",
       "http_status": 206,
       "candidates": [
         {
           "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build3201.plist",
-          "status": "ok",
-          "http_status": 200,
-          "version": "8.9.200.3201",
-          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build3201.ipa"
-        }
-      ],
-      "version": "8.9.200.3201",
-      "parsed_results": [
-        {
-          "build": 3201,
-          "version": "8.9.200.3201",
-          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build3201.ipa",
-          "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3201.html",
-          "plist": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build3201.plist"
+          "status": "retryable",
+          "http_status": 0
         }
       ]
     },
@@ -5025,6 +4422,7 @@
     {
       "build": 3208,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3208.html",
@@ -5275,7 +4673,6 @@
     {
       "build": 3233,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3233.html",
@@ -5596,6 +4993,7 @@
     {
       "build": 3265,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3265.html",
@@ -5606,6 +5004,7 @@
     {
       "build": 3266,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3266.html",
@@ -5616,6 +5015,7 @@
     {
       "build": 3267,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3267.html",
@@ -5626,6 +5026,7 @@
     {
       "build": 3268,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3268.html",
@@ -5636,6 +5037,7 @@
     {
       "build": 3269,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3269.html",
@@ -5666,6 +5068,7 @@
     {
       "build": 3272,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3272.html",
@@ -5676,6 +5079,7 @@
     {
       "build": 3273,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3273.html",
@@ -5686,6 +5090,7 @@
     {
       "build": 3274,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3274.html",
@@ -5706,6 +5111,7 @@
     {
       "build": 3276,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3276.html",
@@ -5716,6 +5122,7 @@
     {
       "build": 3277,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3277.html",
@@ -5726,6 +5133,7 @@
     {
       "build": 3278,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3278.html",
@@ -5736,6 +5144,7 @@
     {
       "build": 3279,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3279.html",
@@ -6296,28 +5705,16 @@
     {
       "build": 3335,
       "attempts": [
-        "ok"
+        "parse_failed"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3335.html",
-      "status": "ok",
-      "http_status": 200,
+      "status": "parse_failed",
+      "http_status": 206,
       "candidates": [
         {
           "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-xcode26-db-build3335.plist",
-          "status": "ok",
-          "http_status": 200,
-          "version": "11.10.3335",
-          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-xcode26-db-build3335.ipa"
-        }
-      ],
-      "version": "11.10.3335",
-      "parsed_results": [
-        {
-          "build": 3335,
-          "version": "11.10.3335",
-          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-xcode26-db-build3335.ipa",
-          "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3335.html",
-          "plist": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-xcode26-db-build3335.plist"
+          "status": "retryable",
+          "http_status": 0
         }
       ]
     },
@@ -6378,26 +5775,15 @@
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3341.html",
       "status": "ok",
-      "http_status": 206,
+      "http_status": 200,
       "candidates": [
         {
           "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build3341.plist",
-          "status": "ok",
-          "http_status": 200,
-          "version": "7.10.100.3341",
-          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build3341.ipa"
+          "status": "retryable",
+          "http_status": 0
         }
       ],
-      "version": "7.10.100.3341",
-      "parsed_results": [
-        {
-          "build": 3341,
-          "version": "7.10.100.3341",
-          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build3341.ipa",
-          "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3341.html",
-          "plist": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build3341.plist"
-        }
-      ]
+      "version": "8.10"
     },
     {
       "build": 3342,
@@ -6684,15 +6070,26 @@
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3368.html",
       "status": "ok",
-      "http_status": 206,
+      "http_status": 200,
       "candidates": [
         {
           "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build3368.plist",
-          "status": "retryable",
-          "http_status": 0
+          "status": "ok",
+          "http_status": 200,
+          "version": "8.10.200.3368",
+          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build3368.ipa"
         }
       ],
-      "version": "8.10"
+      "version": "8.10.200.3368",
+      "parsed_results": [
+        {
+          "build": 3368,
+          "version": "8.10.200.3368",
+          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build3368.ipa",
+          "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3368.html",
+          "plist": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build3368.plist"
+        }
+      ]
     },
     {
       "build": 3369,
@@ -6707,7 +6104,6 @@
     {
       "build": 3370,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3370.html",
@@ -6728,7 +6124,6 @@
     {
       "build": 3372,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3372.html",
@@ -6739,7 +6134,6 @@
     {
       "build": 3373,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3373.html",
@@ -6750,7 +6144,6 @@
     {
       "build": 3374,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3374.html",
@@ -6761,7 +6154,6 @@
     {
       "build": 3375,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3375.html",
@@ -6772,7 +6164,6 @@
     {
       "build": 3376,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3376.html",
@@ -6783,7 +6174,6 @@
     {
       "build": 3377,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3377.html",
@@ -6794,7 +6184,6 @@
     {
       "build": 3378,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3378.html",
@@ -6815,7 +6204,6 @@
     {
       "build": 3380,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3380.html",
@@ -6924,11 +6312,22 @@
       "candidates": [
         {
           "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build3390.plist",
-          "status": "retryable",
-          "http_status": 0
+          "status": "ok",
+          "http_status": 200,
+          "version": "8.9.201.3390",
+          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build3390.ipa"
         }
       ],
-      "version": "8.9.201"
+      "version": "8.9.201.3390",
+      "parsed_results": [
+        {
+          "build": 3390,
+          "version": "8.9.201.3390",
+          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build3390.ipa",
+          "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3390.html",
+          "plist": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build3390.plist"
+        }
+      ]
     },
     {
       "build": 3391,
@@ -7653,28 +7052,16 @@
     {
       "build": 3463,
       "attempts": [
-        "ok"
+        "parse_failed"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3463.html",
-      "status": "ok",
+      "status": "parse_failed",
       "http_status": 206,
       "candidates": [
         {
           "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build3463.plist",
-          "status": "ok",
-          "http_status": 200,
-          "version": "8.10.199.3463",
-          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build3463.ipa"
-        }
-      ],
-      "version": "8.10.199.3463",
-      "parsed_results": [
-        {
-          "build": 3463,
-          "version": "8.10.199.3463",
-          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build3463.ipa",
-          "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3463.html",
-          "plist": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build3463.plist"
+          "status": "retryable",
+          "http_status": 0
         }
       ]
     },
@@ -7727,6 +7114,7 @@
     {
       "build": 3468,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3468.html",
@@ -7747,6 +7135,7 @@
     {
       "build": 3470,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3470.html",
@@ -7817,6 +7206,7 @@
     {
       "build": 3477,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3477.html",
@@ -8897,6 +8287,7 @@
     {
       "build": 3585,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3585.html",
@@ -8907,6 +8298,7 @@
     {
       "build": 3586,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3586.html",
@@ -9269,7 +8661,7 @@
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3620.html",
       "status": "ok",
-      "http_status": 206,
+      "http_status": 200,
       "candidates": [
         {
           "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build3620.plist",
@@ -9491,6 +8883,7 @@
     {
       "build": 3639,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3639.html",
@@ -9501,6 +8894,7 @@
     {
       "build": 3640,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3640.html",
@@ -9511,6 +8905,7 @@
     {
       "build": 3641,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3641.html",
@@ -9521,6 +8916,7 @@
     {
       "build": 3642,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3642.html",
@@ -9531,6 +8927,7 @@
     {
       "build": 3643,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3643.html",
@@ -9569,6 +8966,7 @@
     {
       "build": 3645,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3645.html",
@@ -9579,6 +8977,7 @@
     {
       "build": 3646,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3646.html",
@@ -9589,6 +8988,7 @@
     {
       "build": 3647,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3647.html",
@@ -10069,6 +9469,7 @@
     {
       "build": 3695,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3695.html",
@@ -10079,6 +9480,7 @@
     {
       "build": 3696,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3696.html",
@@ -10187,11 +9589,22 @@
       "candidates": [
         {
           "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build3706.plist",
-          "status": "retryable",
-          "http_status": 0
+          "status": "ok",
+          "http_status": 200,
+          "version": "8.11.199.3706",
+          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build3706.ipa"
         }
       ],
-      "version": "8.11.199.3706"
+      "version": "8.11.199.3706",
+      "parsed_results": [
+        {
+          "build": 3706,
+          "version": "8.11.199.3706",
+          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build3706.ipa",
+          "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3706.html",
+          "plist": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build3706.plist"
+        }
+      ]
     },
     {
       "build": 3707,
@@ -10276,6 +9689,7 @@
     {
       "build": 3715,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3715.html",
@@ -10316,6 +9730,7 @@
     {
       "build": 3719,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3719.html",
@@ -10376,7 +9791,6 @@
     {
       "build": 3725,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3725.html",
@@ -10515,25 +9929,48 @@
       "candidates": [
         {
           "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-xcode26-db-build3738.plist",
-          "status": "retryable",
-          "http_status": 0
+          "status": "ok",
+          "http_status": 200,
+          "version": "11.11.100.3738",
+          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-xcode26-db-build3738.ipa"
         }
       ],
-      "version": "11.11"
+      "version": "11.11.100.3738",
+      "parsed_results": [
+        {
+          "build": 3738,
+          "version": "11.11.100.3738",
+          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-xcode26-db-build3738.ipa",
+          "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3738.html",
+          "plist": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-xcode26-db-build3738.plist"
+        }
+      ]
     },
     {
       "build": 3739,
       "attempts": [
-        "parse_failed"
+        "ok"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3739.html",
-      "status": "parse_failed",
+      "status": "ok",
       "http_status": 206,
       "candidates": [
         {
           "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build3739.plist",
-          "status": "retryable",
-          "http_status": 0
+          "status": "ok",
+          "http_status": 200,
+          "version": "8.11.199.3739",
+          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build3739.ipa"
+        }
+      ],
+      "version": "8.11.199.3739",
+      "parsed_results": [
+        {
+          "build": 3739,
+          "version": "8.11.199.3739",
+          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build3739.ipa",
+          "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3739.html",
+          "plist": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build3739.plist"
         }
       ]
     },
@@ -11088,22 +10525,11 @@
       "candidates": [
         {
           "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-xcode26-db-build3794.plist",
-          "status": "ok",
-          "http_status": 200,
-          "version": "11.11.100.3794",
-          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-xcode26-db-build3794.ipa"
+          "status": "retryable",
+          "http_status": 0
         }
       ],
-      "version": "11.11.100.3794",
-      "parsed_results": [
-        {
-          "build": 3794,
-          "version": "11.11.100.3794",
-          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-xcode26-db-build3794.ipa",
-          "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3794.html",
-          "plist": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-xcode26-db-build3794.plist"
-        }
-      ]
+      "version": "11.11"
     },
     {
       "build": 3795,
@@ -11168,6 +10594,7 @@
     {
       "build": 3801,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3801.html",
@@ -11198,7 +10625,6 @@
     {
       "build": 3804,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3804.html",
@@ -11239,6 +10665,7 @@
     {
       "build": 3808,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3808.html",
@@ -11309,6 +10736,7 @@
     {
       "build": 3815,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3815.html",
@@ -11329,6 +10757,7 @@
     {
       "build": 3817,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3817.html",
@@ -11339,6 +10768,7 @@
     {
       "build": 3818,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3818.html",
@@ -11769,7 +11199,6 @@
     {
       "build": 3861,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3861.html",
@@ -11780,7 +11209,6 @@
     {
       "build": 3862,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3862.html",
@@ -11791,7 +11219,6 @@
     {
       "build": 3863,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3863.html",
@@ -11802,7 +11229,6 @@
     {
       "build": 3864,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3864.html",
@@ -11813,7 +11239,6 @@
     {
       "build": 3865,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3865.html",
@@ -11824,7 +11249,6 @@
     {
       "build": 3866,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3866.html",
@@ -11835,7 +11259,6 @@
     {
       "build": 3867,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3867.html",
@@ -11846,7 +11269,6 @@
     {
       "build": 3868,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3868.html",
@@ -11867,7 +11289,6 @@
     {
       "build": 3870,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3870.html",
@@ -12648,16 +12069,28 @@
     {
       "build": 3948,
       "attempts": [
-        "parse_failed"
+        "ok"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3948.html",
-      "status": "parse_failed",
+      "status": "ok",
       "http_status": 206,
       "candidates": [
         {
           "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build3948.plist",
-          "status": "retryable",
-          "http_status": 0
+          "status": "ok",
+          "http_status": 200,
+          "version": "9.0.100.3948",
+          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build3948.ipa"
+        }
+      ],
+      "version": "9.0.100.3948",
+      "parsed_results": [
+        {
+          "build": 3948,
+          "version": "9.0.100.3948",
+          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build3948.ipa",
+          "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3948.html",
+          "plist": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build3948.plist"
         }
       ]
     },
@@ -12694,7 +12127,6 @@
     {
       "build": 3952,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3952.html",
@@ -12775,7 +12207,6 @@
     {
       "build": 3960,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome3960.html",
@@ -15304,7 +14735,6 @@
     {
       "build": 4211,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4211.html",
@@ -15643,25 +15073,48 @@
       "candidates": [
         {
           "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build4244.plist",
-          "status": "retryable",
-          "http_status": 0
+          "status": "ok",
+          "http_status": 200,
+          "version": "9.0.100.4244",
+          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build4244.ipa"
         }
       ],
-      "version": "9.0"
+      "version": "9.0.100.4244",
+      "parsed_results": [
+        {
+          "build": 4244,
+          "version": "9.0.100.4244",
+          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build4244.ipa",
+          "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4244.html",
+          "plist": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build4244.plist"
+        }
+      ]
     },
     {
       "build": 4245,
       "attempts": [
-        "parse_failed"
+        "ok"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4245.html",
-      "status": "parse_failed",
-      "http_status": 200,
+      "status": "ok",
+      "http_status": 206,
       "candidates": [
         {
           "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build4245.plist",
-          "status": "retryable",
-          "http_status": 0
+          "status": "ok",
+          "http_status": 200,
+          "version": "9.0.100.4245",
+          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build4245.ipa"
+        }
+      ],
+      "version": "9.0.100.4245",
+      "parsed_results": [
+        {
+          "build": 4245,
+          "version": "9.0.100.4245",
+          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build4245.ipa",
+          "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4245.html",
+          "plist": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build4245.plist"
         }
       ]
     },
@@ -15746,11 +15199,22 @@
       "candidates": [
         {
           "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build4253.plist",
-          "status": "retryable",
-          "http_status": 0
+          "status": "ok",
+          "http_status": 200,
+          "version": "9.0.100.4253",
+          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build4253.ipa"
         }
       ],
-      "version": "9.0"
+      "version": "9.0.100.4253",
+      "parsed_results": [
+        {
+          "build": 4253,
+          "version": "9.0.100.4253",
+          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build4253.ipa",
+          "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4253.html",
+          "plist": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build4253.plist"
+        }
+      ]
     },
     {
       "build": 4254,
@@ -15855,7 +15319,6 @@
     {
       "build": 4264,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4264.html",
@@ -16144,11 +15607,22 @@
       "candidates": [
         {
           "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build4292.plist",
-          "status": "retryable",
-          "http_status": 0
+          "status": "ok",
+          "http_status": 200,
+          "version": "9.0.100.4292",
+          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build4292.ipa"
         }
       ],
-      "version": "9.0"
+      "version": "9.0.100.4292",
+      "parsed_results": [
+        {
+          "build": 4292,
+          "version": "9.0.100.4292",
+          "ipa": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/ipa/MiHome-ios-Feature-build4292.ipa",
+          "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4292.html",
+          "plist": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build4292.plist"
+        }
+      ]
     },
     {
       "build": 4293,
@@ -16423,7 +15897,6 @@
     {
       "build": 4320,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4320.html",
@@ -16434,7 +15907,6 @@
     {
       "build": 4321,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4321.html",
@@ -16445,7 +15917,6 @@
     {
       "build": 4322,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4322.html",
@@ -16456,7 +15927,6 @@
     {
       "build": 4323,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4323.html",
@@ -16467,7 +15937,6 @@
     {
       "build": 4324,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4324.html",
@@ -16478,7 +15947,6 @@
     {
       "build": 4325,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4325.html",
@@ -16489,7 +15957,6 @@
     {
       "build": 4326,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4326.html",
@@ -16500,7 +15967,6 @@
     {
       "build": 4327,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4327.html",
@@ -17765,7 +17231,7 @@
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4453.html",
       "status": "ok",
-      "http_status": 200,
+      "http_status": 206,
       "candidates": [
         {
           "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build4453.plist",
@@ -20204,7 +19670,7 @@
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4689.html",
       "status": "ok",
-      "http_status": 200,
+      "http_status": 206,
       "candidates": [
         {
           "url": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/AppStore/adhoc/plist/MiHome-ios-Feature-build4689.plist",
@@ -20711,6 +20177,566 @@
         "http_error"
       ],
       "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4738.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4739,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4739.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4740,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4740.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4741,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4741.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4742,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4742.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4743,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4743.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4744,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4744.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4745,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4745.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4746,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4746.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4747,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4747.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4748,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4748.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4749,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4749.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4750,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4750.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4751,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4751.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4752,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4752.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4753,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4753.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4754,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4754.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4755,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4755.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4756,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4756.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4757,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4757.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4758,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4758.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4759,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4759.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4760,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4760.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4761,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4761.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4762,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4762.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4763,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4763.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4764,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4764.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4765,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4765.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4766,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4766.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4767,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4767.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4768,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4768.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4769,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4769.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4770,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4770.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4771,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4771.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4772,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4772.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4773,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4773.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4774,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4774.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4775,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4775.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4776,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4776.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4777,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4777.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4778,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4778.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4779,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4779.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4780,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4780.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4781,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4781.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4782,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4782.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4783,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4783.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4784,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4784.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4785,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4785.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4786,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4786.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4787,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4787.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4788,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4788.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4789,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4789.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4790,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4790.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4791,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4791.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4792,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4792.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4793,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4793.html",
+      "status": "http_error",
+      "http_status": 403,
+      "candidates": []
+    },
+    {
+      "build": 4794,
+      "attempts": [
+        "http_error"
+      ],
+      "html": "https://cdn.cnbj1.fds.api.mi-img.com/mijia-ios-adhoc/MiHome4794.html",
       "status": "http_error",
       "http_status": 403,
       "candidates": []
