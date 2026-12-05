@@ -16805,7 +16805,6 @@
     {
       "build": 16764,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "status": "http_error"
