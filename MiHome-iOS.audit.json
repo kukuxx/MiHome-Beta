@@ -7089,6 +7089,7 @@
     {
       "build": 15380,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -14422,6 +14423,7 @@
     {
       "build": 16425,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -22179,6 +22181,7 @@
     {
       "build": 17529,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
