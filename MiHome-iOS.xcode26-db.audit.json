@@ -783,6 +783,7 @@
     {
       "build": 2875,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -804,6 +805,7 @@
     {
       "build": 2878,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -818,7 +820,6 @@
     {
       "build": 2880,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -826,7 +827,6 @@
     {
       "build": 2881,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -834,6 +834,7 @@
     {
       "build": 2882,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -841,7 +842,6 @@
     {
       "build": 2883,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -856,7 +856,6 @@
     {
       "build": 2885,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -872,6 +871,7 @@
     {
       "build": 2887,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -879,7 +879,6 @@
     {
       "build": 2888,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -918,6 +917,7 @@
     {
       "build": 2893,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -925,6 +925,7 @@
     {
       "build": 2894,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -932,6 +933,7 @@
     {
       "build": 2895,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -939,6 +941,7 @@
     {
       "build": 2896,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -953,6 +956,7 @@
     {
       "build": 2898,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -974,7 +978,6 @@
     {
       "build": 2901,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -989,6 +992,7 @@
     {
       "build": 2903,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -1951,6 +1955,7 @@
     {
       "build": 3040,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -1965,6 +1970,7 @@
     {
       "build": 3042,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -1972,6 +1978,7 @@
     {
       "build": 3043,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -1979,6 +1986,7 @@
     {
       "build": 3044,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -1986,6 +1994,7 @@
     {
       "build": 3045,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -2000,6 +2009,7 @@
     {
       "build": 3047,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -2007,6 +2017,7 @@
     {
       "build": 3048,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -2014,6 +2025,7 @@
     {
       "build": 3049,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -2021,6 +2033,7 @@
     {
       "build": 3050,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -2028,6 +2041,7 @@
     {
       "build": 3051,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -2035,6 +2049,7 @@
     {
       "build": 3052,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -4664,7 +4679,6 @@
     {
       "build": 3427,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -4679,7 +4693,6 @@
     {
       "build": 3429,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -4687,7 +4700,6 @@
     {
       "build": 3430,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -4695,7 +4707,6 @@
     {
       "build": 3431,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -4710,7 +4721,6 @@
     {
       "build": 3433,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -4718,7 +4728,6 @@
     {
       "build": 3434,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -8151,6 +8160,7 @@
     {
       "build": 3924,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -8158,6 +8168,7 @@
     {
       "build": 3925,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -8165,6 +8176,7 @@
     {
       "build": 3926,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -8172,6 +8184,7 @@
     {
       "build": 3927,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -8179,6 +8192,7 @@
     {
       "build": 3928,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -8186,6 +8200,7 @@
     {
       "build": 3929,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -8193,6 +8208,7 @@
     {
       "build": 3930,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -8200,6 +8216,7 @@
     {
       "build": 3931,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -8207,6 +8224,7 @@
     {
       "build": 3932,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -8214,6 +8232,7 @@
     {
       "build": 3933,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -12218,7 +12237,6 @@
     {
       "build": 4505,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -12226,7 +12244,6 @@
     {
       "build": 4506,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -12234,7 +12251,6 @@
     {
       "build": 4507,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -12242,7 +12258,6 @@
     {
       "build": 4508,
       "attempts": [
-        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -14777,6 +14792,7 @@
     {
       "build": 4870,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -14784,6 +14800,7 @@
     {
       "build": 4871,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -14791,6 +14808,7 @@
     {
       "build": 4872,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -14798,6 +14816,7 @@
     {
       "build": 4873,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -14812,6 +14831,7 @@
     {
       "build": 4875,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -14819,6 +14839,7 @@
     {
       "build": 4876,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -14826,6 +14847,7 @@
     {
       "build": 4877,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -14833,6 +14855,7 @@
     {
       "build": 4878,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
@@ -14840,6 +14863,7 @@
     {
       "build": 4879,
       "attempts": [
+        "retryable",
         "http_error"
       ],
       "status": "http_error"
